@@ -28,6 +28,8 @@ function Login() {
         phone: phone,
       });
 
+      console.log(import.meta.env.VITE_BASE_URL);
+
       if (res.data.token) {
         login({
           _id: res.data._id,
